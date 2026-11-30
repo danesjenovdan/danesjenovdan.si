@@ -33,6 +33,16 @@ if sentry_url := os.getenv("DJANGO_SENTRY_URL", False):
     import sentry_sdk
     from sentry_sdk.integrations.django import DjangoIntegration
 
+    def before_send(event, hint):
+        logentry = event.get("logentry") or {}
+        message = logentry.get("message") or ""
+
+        # drop this event (copy paste h1 from google docs, e.g.)
+        if 'Missing config for "header-one"' in message and "Deleting block" in message:
+            return None
+
+        return event
+
     sentry_sdk.init(
         sentry_url,
         integrations=[DjangoIntegration()],
@@ -41,4 +51,5 @@ if sentry_url := os.getenv("DJANGO_SENTRY_URL", False):
         traces_sample_rate=0,
         send_client_reports=False,
         auto_session_tracking=False,
+        before_send=before_send,
     )
