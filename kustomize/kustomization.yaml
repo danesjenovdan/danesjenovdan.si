@@ -12,7 +12,7 @@ resources:
 images:
   - name: danesjenovdan
     newName: rg.fr-par.scw.cloud/djnd/danesjenovdan
-    newTag: '34bfb9444441fbdb8e87bcd30fbf247fa432e4c3'
+    newTag: '03c35acb33cb2bb93d122c0b359b252bf1f82881'
   - name: danesjenovdan-website-redirects
     newName: rg.fr-par.scw.cloud/djnd/danesjenovdan-website-redirects
-    newTag: '34bfb9444441fbdb8e87bcd30fbf247fa432e4c3'
+    newTag: '03c35acb33cb2bb93d122c0b359b252bf1f82881'
