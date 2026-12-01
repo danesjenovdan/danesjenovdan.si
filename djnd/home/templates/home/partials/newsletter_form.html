@@ -5,16 +5,20 @@
     <label for="subscribe-email-{{ blockname }}-{{ id }}" class="font-mono text-sm">{% translate "Vpiši svoj e-naslov" %}</label>
     <input type="email" id="subscribe-email-{{ blockname }}-{{ id }}" class="w-full px-2 pt-1.5 pb-2 border border-dark font-semibold" required>
   </div>
-  {% comment %} <div class="flex gap-2 mt-2">
-    <input id="subscribe-consent-{{ blockname }}-{{ id }}" type="checkbox" value="" class="w-6 h-6 shrink-0 border border-dark" required>
-    <label for="subscribe-consent-{{ blockname }}-{{ id }}" class="font-mono text-sm/4">
-      {% if is_programmers_newsletter %}
-      {% translate 'Strinjam se, da mi Danes je nov dan po e-pošti pošilja programerski novičnik.' %}
-      {% else %}
-      {% translate 'Strinjam se, da mi Danes je nov dan po e-pošti pošilja Občasnik in druga obvestila.' %}
-      {% endif %}
-    </label>
-  </div> {% endcomment %}
+  <div class="mt-2 text-xs">
+    {% if is_programmers_newsletter %}
+    S klikom na »Naroči se« soglašate, da Danes je nov dan
+    vaš e-naslov uporablja za pošiljanje Programerskega novičnika. Od prejemanja
+    se lahko kadarkoli odjavite s klikom na povezavo za odjavo v
+    prejetem sporočilu. Več informacij najdete v
+    {% else %}
+    S klikom na »Naroči se« soglašate, da Danes je nov dan
+    vaš e-naslov uporablja za pošiljanje novičnika. Od prejemanja
+    se lahko kadarkoli odjavite s klikom na povezavo za odjavo v
+    prejetem sporočilu. Več informacij najdete v
+    {% endif %}
+    {% if settings.home.GeneralSettings.privacy_policy_page %}<a href="{% pageurl settings.home.GeneralSettings.privacy_policy_page %}" target="_blank" class="font-medium underline hover:no-underline">Politiki zasebnosti</a>{% else %}Politiki zasebnosti{% endif %}.
+  </div>
   <div>
     <div x-show="!loading" class="mt-2 p-px">
       {% translate 'Naroči se' as button_text %}
