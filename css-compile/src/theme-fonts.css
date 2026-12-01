@@ -11,6 +11,8 @@
 @theme {
   --font-mono: "Courier New", monospace;
   --font-mono-flags: "Courier New", monospace, "noto-color-emoji-flag-subset";
+  --text-xs: 0.75rem;
+  --text-xs--line-height: 0.875rem;
   --text-sm: 0.875rem;
   --text-sm--line-height: 1rem;
   --text-base: 1rem;
