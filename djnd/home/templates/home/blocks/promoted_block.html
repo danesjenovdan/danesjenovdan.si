@@ -23,13 +23,13 @@
             </span>
           </h2>
           <div>
-            <p class="text-md max-xl:text-smd">
+            <div class="text-md max-xl:text-smd rich-text rich-text--snug">
               {% if value.promoted_snippet.description %}
-              {{ value.promoted_snippet.description }}
+              {{ value.promoted_snippet.description|richtext }}
               {% elif value.promoted_snippet.activity %}
               {{ value.promoted_snippet.activity.description }}
               {% endif %}
-            </p>
+            </div>
           </div>
         </div>
         {% if value.promoted_snippet.image %}
