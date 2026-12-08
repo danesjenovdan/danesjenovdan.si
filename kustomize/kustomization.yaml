@@ -12,7 +12,7 @@ resources:
 images:
   - name: danesjenovdan-staging
     newName: rg.fr-par.scw.cloud/djnd/danesjenovdan-staging
-    newTag: 'f54283998909421aa54265909053cad9604f3360'
+    newTag: '25bd08132f6f53022e979d19d312991536dfc7c9'
   # - name: danesjenovdan-website-redirects
   #   newName: rg.fr-par.scw.cloud/djnd/danesjenovdan-website-redirects
-  #   newTag: 'f54283998909421aa54265909053cad9604f3360'
+  #   newTag: '25bd08132f6f53022e979d19d312991536dfc7c9'
