@@ -48,6 +48,16 @@
     }
   }
 
+  &.rich-text--snug {
+    p,
+    ul,
+    ol,
+    hr,
+    blockquote {
+      @apply mb-3 last:mb-0 text-md/snug max-xl:text-smd/snug;
+    }
+  }
+
   &.rich-text--base {
     p,
     ul,
