@@ -216,8 +216,16 @@ class Promoted(TranslatableMixin, models.Model):
         verbose_name="Naslov",
         help_text="Če so polja prazna in obstaja Aktivnost (Projekt), se uporabijo podatki Aktivnosti (Projekta)",
     )
-    description = models.CharField(
+    description = RichTextField(
+        null=True,
         blank=True,
+        features=[
+            "bold",
+            "italic",
+            "strikethrough",
+            "ul",
+            "ol",
+        ],
         verbose_name="Opis",
     )
     image = models.ForeignKey(
